@@ -1,6 +1,5 @@
 <div align="center">
-it'ꮪ re𐐼llყ ꬶ𐐫𐐫𝑑 t𐐫 he𐐼r ყ𐐫ur 𝑣𐐫ice ꮪ𐐼ყinꬶ ꭑყ n𐐼ꭑeㅤ...ㅤ౨ৎ<br>
-♡︎ㅤ it ꮪ𐐫un𝑑ꮪ ꮪ𐐫 ꮪweet<br>
-c𐐫ꭑinꬶ fr𐐫ꭑ the li𝑝ꮪ 𐐫f 𐐼n 𐐼nꬶelㅤㅤ꒱꒱
+[ ͏͏... ͏͏] ͏͏ ͏ ͏͏ ͏ y𐐫⃗𝑢 b͜et𝐫𐐼yed m⃨e ͏͏ ͏ ͏͏ ͏͏ ͏𑁍 ͏ ͏͏  𐐼𝒏d i ᴋ𝒏𐐫⃗w tℎ͟𐐼t
+       y𐐫⃗𝑢'll 𝒏eѵe𝐫 ͏͏ ͏ ͏͏ ͏ ͏͏͏͏♡ ͏͏ ͏͏ ͏͏ ͏͏͏͏͏͏͏͏͏͏͏ƒeel 𝒔𐐫⃗𝐫𝐫y
 <hr>
-estj melancholic-phlegmatic sx1spsx7sx4 vfle sluei m[O]HIve/G/ lawful neutral VNBP secure attachment
+esfj sanguine-phlegmatic sx2sx6sxsp9 fevl sluai mO[H]ivE/G/ pr/re chaotic neutral VNBP
